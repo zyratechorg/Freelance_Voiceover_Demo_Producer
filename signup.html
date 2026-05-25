@@ -19,11 +19,27 @@
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
     <style>
+        :root {
+            --auth-field-radius: 12px;
+        }
+
         .auth-top-controls {
             position: fixed;
             top: 1rem;
             inset-inline-end: 1rem;
             z-index: 1100;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .auth-top-controls .btn {
+            width: 42px;
+            height: 42px;
+            padding: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .auth-section {
@@ -46,7 +62,12 @@
             background: transparent;
             color: var(--text-main);
             border-color: var(--glass-border);
+            border-radius: var(--auth-field-radius);
             box-shadow: none;
+        }
+
+        .auth-card .btn-premium {
+            border-radius: var(--auth-field-radius);
         }
 
         [data-theme="dark"] .auth-card .form-control {
@@ -82,12 +103,40 @@
             justify-content: center;
             gap: 0.6rem;
             border: 1px solid var(--glass-border);
-            border-radius: 12px;
+            border-radius: var(--auth-field-radius);
             background: transparent;
             color: var(--text-main);
             padding: 0.6rem 1rem;
             font-weight: 600;
             transition: var(--transition-smooth);
+        }
+
+        .social-auth-options {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.75rem;
+        }
+
+        @media (max-width: 576px) {
+            .social-auth-options {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .auth-top-controls {
+                top: 0.5rem;
+                inset-inline-end: 0.5rem;
+            }
+
+            .auth-top-controls .btn {
+                width: 38px;
+                height: 38px;
+            }
+
+            .auth-section {
+                padding-top: 4.25rem;
+            }
         }
 
         .social-auth-btn:hover {
@@ -169,7 +218,7 @@
                             <button type="submit" class="btn btn-primary-glow btn-premium w-100">Create Account</button>
 
                             <div class="social-auth-divider">or continue with</div>
-                            <div class="d-grid gap-2">
+                            <div class="social-auth-options">
                                 <button type="button" class="social-auth-btn"><i class="bi bi-google"></i>
                                     Google</button>
                                 <button type="button" class="social-auth-btn"><i class="bi bi-facebook"></i>

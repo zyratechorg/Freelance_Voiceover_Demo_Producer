@@ -55,6 +55,38 @@ body {
     text-align: start;
 }
 
+section {
+    background-color: var(--secondary-bg);
+}
+
+.hero-section,
+.hero-section-2,
+.clients-hero,
+.reel-hero {
+    background-image: linear-gradient(rgba(7, 11, 20, 0.72), rgba(7, 11, 20, 0.72)), url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=1920&h=1080&fit=crop') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+[data-theme="light"] .hero-section,
+[data-theme="light"] .hero-section-2,
+[data-theme="light"] .clients-hero,
+[data-theme="light"] .reel-hero {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)), url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=1920&h=1080&fit=crop') !important;
+}
+
+[data-theme="light"] .navbar .nav-link,
+[data-theme="light"] .navbar .brand-logo-text,
+[data-theme="light"] .hero-section h1,
+[data-theme="light"] .hero-section-2 h1,
+[data-theme="light"] .hero-section p,
+[data-theme="light"] .hero-section-2 p,
+[data-theme="light"] .hero-section .text-muted,
+[data-theme="light"] .hero-section-2 .text-muted {
+    color: #0f172a !important;
+}
+
 h1,
 h2,
 h3,
@@ -700,6 +732,12 @@ footer .text-info.fs-5:focus-visible {
 @media (max-width: 768px) {
     .table-responsive .table {
         min-width: 650px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .dashboard-header .user-profile-widget .d-none.d-md-block {
+        display: none !important;
     }
 }
 

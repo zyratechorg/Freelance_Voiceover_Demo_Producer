@@ -148,6 +148,54 @@
             border-color: var(--accent-blue);
         }
 
+        .sonic-process-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .visual-mosaic-card {
+            position: relative;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            min-height: 280px;
+            background: #081523;
+        }
+
+        .visual-mosaic-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: scale(1.01);
+            transition: var(--transition-smooth);
+        }
+
+        .visual-mosaic-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(2, 10, 20, 0.12) 0%, rgba(2, 10, 20, 0.72) 100%);
+        }
+
+        .visual-mosaic-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .visual-mosaic-copy {
+            position: absolute;
+            inset-inline: 1.2rem;
+            bottom: 1rem;
+            z-index: 1;
+        }
+
+        .visual-mosaic-copy h4 {
+            margin-bottom: 0.35rem;
+        }
+
         @media (max-width: 576px) {
             .footer-bottom-row {
                 flex-direction: column;
@@ -243,6 +291,34 @@
         <div class="hero-waveform" id="bg-waveform"></div>
     </section>
 
+    <!-- Section 2: Sonic Impact (Stats) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="glass-panel p-5">
+                <div class="row g-4 text-center align-items-center">
+                    <div class="col-md-4">
+                        <div class="p-3">
+                            <h2 class="display-3 fw-bold text-info mb-0">98%</h2>
+                            <p class="text-muted text-uppercase small ls-1">Cast Success Rate</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 border-md-start border-md-end border-secondary border-opacity-25">
+                        <div class="p-3">
+                            <h2 class="display-3 fw-bold mb-0" style="color: var(--accent-purple);">15+</h2>
+                            <p class="text-muted text-uppercase small ls-1">Industry Awards</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-3">
+                            <h2 class="display-3 fw-bold mb-0" style="color: var(--accent-gold);">5k+</h2>
+                            <p class="text-muted text-uppercase small ls-1">Demos Delivered</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Categories Section -->
     <section class="py-5">
         <div class="container">
@@ -281,6 +357,57 @@
                         <i class="bi bi-film category-icon"></i>
                         <h4>Trailers</h4>
                         <p class="text-muted small">Epic cinematic narration and grit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-darker">
+        <div class="container">
+            <div class="row align-items-end g-4 mb-4">
+                <div class="col-lg-7">
+                    <h2 class="display-5 mb-3">Inside The <span class="text-info">Production Room</span></h2>
+                    <p class="text-muted mb-0">See the visual side of our workflow, from live vocal direction to
+                        cinematic post-production polish.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <div class="visual-mosaic-card h-100">
+                        <img src="https://www.reelcrafter.com/wp-content/uploads/2022/07/voice-over-demo-reel-2.jpg"
+                            alt="Voice artist recording in a studio booth">
+                        <div class="visual-mosaic-copy">
+                            <h4>Directed Recording Sessions</h4>
+                            <p class="text-light text-opacity-75 mb-0">Performance coaching in real time with instant
+                                playback decisions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <div class="visual-mosaic-card">
+                                <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=1000&h=700&fit=crop"
+                                    alt="Audio engineer mixing on a digital console">
+                                <div class="visual-mosaic-copy">
+                                    <h4>Precision Mixing</h4>
+                                    <p class="text-light text-opacity-75 mb-0">Clean, bold, and agency-ready audio
+                                        staging.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="visual-mosaic-card">
+                                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000&h=700&fit=crop"
+                                    alt="Creative editing workspace with production timelines">
+                                <div class="visual-mosaic-copy">
+                                    <h4>Cinematic Editing</h4>
+                                    <p class="text-light text-opacity-75 mb-0">Story-driven arrangements built for
+                                        casting impact.</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -350,7 +477,7 @@
             <div class="row g-4">
                 <div class="col-lg-4">
                     <div class="glass-panel p-4 h-100 text-center">
-                        <div class="mb-4 d-inline-block p-3 rounded-circle bg-info bg-opacity-10">
+                        <div class="mb-4 sonic-process-icon bg-info bg-opacity-10">
                             <i class="bi bi-search fs-2 text-info"></i>
                         </div>
                         <h3>01. Discovery</h3>
@@ -360,7 +487,7 @@
                 </div>
                 <div class="col-lg-4">
                     <div class="glass-panel p-4 h-100 text-center">
-                        <div class="mb-4 d-inline-block p-3 rounded-circle"
+                        <div class="mb-4 sonic-process-icon"
                             style="background: rgba(139, 92, 246, 0.1);">
                             <i class="bi bi-mic fs-2" style="color: var(--accent-purple);"></i>
                         </div>
@@ -371,7 +498,7 @@
                 </div>
                 <div class="col-lg-4">
                     <div class="glass-panel p-4 h-100 text-center">
-                        <div class="mb-4 d-inline-block p-3 rounded-circle"
+                        <div class="mb-4 sonic-process-icon"
                             style="background: rgba(245, 185, 66, 0.1);">
                             <i class="bi bi-stars fs-2" style="color: var(--accent-gold);"></i>
                         </div>
@@ -427,34 +554,6 @@
                             class="glass-panel p-3 position-absolute bottom-0 start-0 m-4 antigravity-float float-delayed-2 d-none d-md-block">
                             <h5 class="mb-0">96kHz Processing</h5>
                             <small class="text-muted">Zero-latency monitoring</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section 3: Sonic Impact (Stats) -->
-    <section class="py-5">
-        <div class="container">
-            <div class="glass-panel p-5">
-                <div class="row g-4 text-center align-items-center">
-                    <div class="col-md-4">
-                        <div class="p-3">
-                            <h2 class="display-3 fw-bold text-info mb-0">98%</h2>
-                            <p class="text-muted text-uppercase small ls-1">Cast Success Rate</p>
-                        </div>
-                    </div>
-                    <div class="col-md-4 border-md-start border-md-end border-secondary border-opacity-25">
-                        <div class="p-3">
-                            <h2 class="display-3 fw-bold mb-0" style="color: var(--accent-purple);">15+</h2>
-                            <p class="text-muted text-uppercase small ls-1">Industry Awards</p>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="p-3">
-                            <h2 class="display-3 fw-bold mb-0" style="color: var(--accent-gold);">5k+</h2>
-                            <p class="text-muted text-uppercase small ls-1">Demos Delivered</p>
                         </div>
                     </div>
                 </div>
