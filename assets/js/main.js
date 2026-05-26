@@ -269,3 +269,23 @@ window.toggleSidebar = () => {
         sidebar.classList.toggle('active');
     }
 };
+
+// Back to Top functionality
+const backToTopBtn = document.getElementById("backToTopBtn");
+
+if (backToTopBtn) {
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+            backToTopBtn.style.display = "flex";
+        } else {
+            backToTopBtn.style.display = "none";
+        }
+    });
+}
+
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}

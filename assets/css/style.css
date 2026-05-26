@@ -829,3 +829,26 @@ footer .text-info.fs-5:focus-visible {
         display: block;
     }
 }
+
+/* Back to Top Button */
+#backToTopBtn {
+    display: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999;
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    border-radius: 50%;
+    box-shadow: 0 10px 20px rgba(58, 190, 255, 0.3);
+    transition: var(--transition-smooth);
+}
+
+#backToTopBtn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(58, 190, 255, 0.5);
+}
