@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initSidebarMenu();
     initAntiGravity();
     initParticles();
+    initBackToTop();
 });
 
 // Theme Management (Dark/Light)
@@ -270,17 +271,17 @@ window.toggleSidebar = () => {
     }
 };
 
-// Back to Top functionality
-const backToTopBtn = document.getElementById("backToTopBtn");
+function initBackToTop() {
+    const backToTopBtn = document.getElementById('backToTopBtn');
+    if (!backToTopBtn) return;
 
-if (backToTopBtn) {
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 300) {
-            backToTopBtn.style.display = "flex";
-        } else {
-            backToTopBtn.style.display = "none";
-        }
-    });
+    const toggleBackToTopButton = () => {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+        backToTopBtn.style.display = scrollTop > 200 ? 'flex' : 'none';
+    };
+
+    window.addEventListener('scroll', toggleBackToTopButton);
+    toggleBackToTopButton();
 }
 
 function scrollToTop() {

@@ -848,6 +848,28 @@ footer .text-info.fs-5:focus-visible {
     transition: var(--transition-smooth);
 }
 
+/* Extra top spacing for Home and Home 2 footer only */
+.footer-home-gap {
+    margin-top: 2.5rem;
+}
+
+/* Footer legal links: keep a little inward space from the edge */
+.footer-bottom-links {
+    margin-right: 1.25rem;
+}
+
+[dir="rtl"] .footer-bottom-links {
+    margin-right: 0;
+    margin-left: 1.25rem;
+}
+
+@media (max-width: 767.98px) {
+    .footer-bottom-links {
+        margin-right: 0;
+        margin-left: 0;
+    }
+}
+
 #backToTopBtn:hover {
     transform: translateY(-5px);
     box-shadow: 0 15px 25px rgba(58, 190, 255, 0.5);
