@@ -830,24 +830,3 @@ footer .text-info.fs-5:focus-visible {
         display: block;
     }
 }
-
-/* Footer text overrides to match header */
-footer .text-muted,
-footer .text-reset,
-footer p,
-footer .small {
-    color: var(--text-main) !important;
-    font-size: 1rem !important;
-    font-weight: 500 !important;
-}
-
-[data-theme="light"] footer,
-[data-theme="light"] footer .text-muted,
-[data-theme="light"] footer .text-reset,
-[data-theme="light"] footer p,
-[data-theme="light"] footer .small,
-[data-theme="light"] footer h3,
-[data-theme="light"] footer h5,
-[data-theme="light"] footer .brand-logo-text {
-    color: #0f172a !important;
-}
