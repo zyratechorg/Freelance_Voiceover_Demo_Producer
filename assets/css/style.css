@@ -861,7 +861,7 @@ footer .text-info.fs-5:focus-visible {
     right: 0;
     top: -2.5rem;
     height: 2.5rem;
-    background: var(--primary-bg);
+    background: var(--secondary-bg);
 }
 
 /* Footer legal links: keep a little inward space from the edge */
